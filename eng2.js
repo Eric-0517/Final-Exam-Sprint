@@ -7,7 +7,7 @@
     const LETTERS = ["A", "B", "C", "D"];
 
     const SUBJECT = "英文閱讀與寫作";
-    const SESSION_SUBJECT = "english-2";
+    const SESSION_SUBJECT = "eng2";
     const QUIZ_NAME = "英文閱讀與寫作(第二次段考)";
 
     const SWAL_COLOR = "#2563eb";
