@@ -7,7 +7,7 @@
     const LETTERS = ["A", "B", "C", "D"];
 
     const SUBJECT = "會計學";
-    const SESSION_SUBJECT = "accounting-2";
+    const SESSION_SUBJECT = "acc2";
     const QUIZ_NAME = "會計學(第二次段考)";
 
     const SWAL_COLOR = "#2563eb";
