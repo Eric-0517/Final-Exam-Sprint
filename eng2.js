@@ -138,7 +138,6 @@
         }
     }
 
-    // Fisher-Yates 洗牌演算法：隨機抽題且不重複
     function pickRandomQuestions(list, count) {
         const copy = list.slice();
 
@@ -1080,10 +1079,8 @@
             renderResults(correct, wrong);
             showScreen("result");
 
-            // 先等待交卷前已排隊的自動儲存完成
             await savingSession;
 
-            // 清除雲端未完成測驗紀錄
             let sessionDeleted = false;
 
             if (await isSignedIn()) {
@@ -1096,10 +1093,8 @@
                 }
             }
 
-            // 標記測驗已完成，避免再次儲存未完成進度
             quizCompleted = true;
 
-            // 儲存本次成績與錯題
             await saveCompletedQuiz(
                 correct,
                 wrong,
