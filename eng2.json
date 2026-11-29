@@ -1,0 +1,967 @@
+[
+  {
+    "id": "eng-001",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅰ. 字彙題",
+    "question": "This child is using colored chalks to _____ pictures on a blank piece of paper.",
+    "options": {
+      "A": "draw",
+      "B": "heat",
+      "C": "mail",
+      "D": "type"
+    },
+    "answer": "A",
+    "explanation": "題意：這個小孩正在用彩色粉筆在一張白紙上「畫」圖。draw 畫畫；heat 加熱；mail 郵寄；type 打字。",
+    "image": ""
+  },
+  {
+    "id": "eng-002",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅰ. 字彙題",
+    "question": "The room was so _________ that I couldn’t even find space for these new chairs.",
+    "options": {
+      "A": "available",
+      "B": "crowded",
+      "C": "empty",
+      "D": "positive"
+    },
+    "answer": "B",
+    "explanation": "題意：這個房間太「擁擠」了，以至於我甚至找不到空間放這些新椅子。available 有空的；crowded 擁擠的；empty 空的；positive 正面的。",
+    "image": ""
+  },
+  {
+    "id": "eng-003",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅰ. 字彙題",
+    "question": "Many people have climbed the main _____ of Mount Jade in Taiwan, which is the highest point on the island.",
+    "options": {
+      "A": "base",
+      "B": "peak",
+      "C": "shore",
+      "D": "valley"
+    },
+    "answer": "B",
+    "explanation": "題意：許多人爬過台灣玉山的主「峰」，它是這座島上的最高點。base 基地；peak 山峰；shore 海岸；valley 峽谷。",
+    "image": ""
+  },
+  {
+    "id": "eng-004",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅰ. 字彙題",
+    "question": "After looking at his grandfather’s _____ on the wall, John was happy to discover that his grandfather and he really looked alike.",
+    "options": {
+      "A": "cattle",
+      "B": "jewelry",
+      "C": "portrait",
+      "D": "whistle"
+    },
+    "answer": "C",
+    "explanation": "題意：看了牆上祖父的「肖像」後，約翰很開心發現祖父和他長得很像。cattle 牛群；jewelry 珠寶；portrait 肖像；whistle 哨子。",
+    "image": ""
+  },
+  {
+    "id": "eng-005",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅰ. 字彙題",
+    "question": "It is risky for people to touch plants in rainforests because some plants can be ______ to humans.",
+    "options": {
+      "A": "fashionable",
+      "B": "jealous",
+      "C": "poisonous",
+      "D": "reasonable"
+    },
+    "answer": "C",
+    "explanation": "題意：人們在雨林中觸摸植物是很冒險的，因為有些植物對人類可能是「有毒的」。fashionable 時尚的；jealous 忌妒的；poisonous 有毒的；reasonable 合理的。",
+    "image": ""
+  },
+  {
+    "id": "eng-006",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅰ. 字彙題",
+    "question": "Governments have the ____ to punish people who drink and drive.",
+    "options": {
+      "A": "authority",
+      "B": "bargain",
+      "C": "courtesy",
+      "D": "infection"
+    },
+    "answer": "A",
+    "explanation": "題意：政府有「權力」處罰酒後駕車的人。authority 權力；bargain 便宜貨/殺價；courtesy 禮貌；infection 感染。",
+    "image": ""
+  },
+  {
+    "id": "eng-007",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅰ. 字彙題",
+    "question": "During the night, the sensor lights in the park will ____ turn on by themselves when someone is passing by.",
+    "options": {
+      "A": "automatically",
+      "B": "organically",
+      "C": "productively",
+      "D": "selfishly"
+    },
+    "answer": "A",
+    "explanation": "題意：在夜晚，當有人經過時，公園裡的感應燈會「自動地」自行亮起。automatically 自動地；organically 有機地；productively 有效率地；selfishly 自私地。",
+    "image": ""
+  },
+  {
+    "id": "eng-008",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅰ. 字彙題",
+    "question": "Chen Chieh-hsien (陳傑憲) _____ the WBSC Premier12 2024 MVP (Most Valuable Player) due to his magnificent performance.",
+    "options": {
+      "A": "was named after",
+      "B": "made fun of",
+      "C": "was in charge of",
+      "D": "stood out as"
+    },
+    "answer": "D",
+    "explanation": "題意：陳傑憲因其傑出表現「脫穎而出成為」2024年世界棒球12強賽最有價值球員。was named after 以…命名；made fun of 取笑；was in charge of 負責；stood out as 脫穎而出成為/以…出名。",
+    "image": ""
+  },
+  {
+    "id": "eng-009",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅰ. 字彙題（同義字）",
+    "question": "Mary came to me and introduced herself again. Apparently, she thought that I had forgotten her name.",
+    "options": {
+      "A": "actively",
+      "B": "entirely",
+      "C": "internally",
+      "D": "obviously"
+    },
+    "answer": "D",
+    "explanation": "Apparently（明顯地）與 obviously（明顯地）意義最接近。actively 主動地；entirely 全部地；internally 內在地。",
+    "image": ""
+  },
+  {
+    "id": "eng-010",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅰ. 字彙題（同義字）",
+    "question": "My sister decided to abandon her old habits and start a fresh chapter in her life.",
+    "options": {
+      "A": "bring about",
+      "B": "carry on",
+      "C": "give up",
+      "D": "run into"
+    },
+    "answer": "C",
+    "explanation": "abandon（放棄）與 give up（放棄）意義最接近。bring about 導致；carry on 繼續；run into 巧遇。",
+    "image": ""
+  },
+  {
+    "id": "eng-011",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅱ. 對話題",
+    "question": "Dad: Hey, you’re always on your phone!\nSon: I know. I just like playing games and watching videos.\nDad: But if you use the phone too much, you might hurt your eyes.\nSon: ____________\nDad: Yeah, let’s go jogging. It’s more fun.",
+    "options": {
+      "A": "Then I should use it less.",
+      "B": "Should I use a new phone?",
+      "C": "Do you like to watch videos, too?",
+      "D": "So you should play online games."
+    },
+    "answer": "A",
+    "explanation": "爸爸提醒手機用太多會傷眼睛，兒子回應「那我應該少用一點」，接著爸爸提議一起去慢跑。",
+    "image": ""
+  },
+  {
+    "id": "eng-012",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅱ. 對話題",
+    "question": "Lucy: Do you know that plastics can take 20 years to break down?\nJohn: That’s awful! We really need to use less plastic.\nLucy: I agree. ____________\nJohn: Great idea! I’ll try that, too.",
+    "options": {
+      "A": "No wonder I prefer buying plastic containers.",
+      "B": "So I keep using plastic straws for all my drinks.",
+      "C": "That’s why I always carry my own water bottle.",
+      "D": "And I make sure to throw away everything I buy."
+    },
+    "answer": "C",
+    "explanation": "兩人討論減少塑膠使用，Lucy 附和並說「這就是為什麼我總是自備水壺」，John 稱讚是個好主意。",
+    "image": ""
+  },
+  {
+    "id": "eng-013",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅱ. 對話題",
+    "question": "Vendor: These vegetables are chemical free.\nCustomer: They look great. But what about the eggs? ____________\nVendor: Of course! We get them straight from the farm every morning. They are the best.",
+    "options": {
+      "A": "Are they fresh?",
+      "B": "How much are they?",
+      "C": "Do you plant them?",
+      "D": "How do you cook them?"
+    },
+    "answer": "A",
+    "explanation": "攤販回答「當然！我們每天早上直接從農場進貨」，可知顧客問的是「它們新鮮嗎？」。",
+    "image": ""
+  },
+  {
+    "id": "eng-014",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅱ. 對話題",
+    "question": "Ken: The line is too long! Let’s cut in line, so we can get into the theater in time.\nJuly: No way. ____________\nKen: OK. Let’s go to the back of the line.",
+    "options": {
+      "A": "Which theater do you prefer?",
+      "B": "Which movie are we going to see?",
+      "C": "How much do you pay for two adults?",
+      "D": "How can you even think of doing that?"
+    },
+    "answer": "D",
+    "explanation": "Ken 提議插隊，July 拒絕並說「你怎麼能有這種想法？」，Ken 隨後同意去隊伍後面排隊。",
+    "image": ""
+  },
+  {
+    "id": "eng-015",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅱ. 對話題",
+    "question": "Dave: I’m going to a job interview this Thursday. What should I prepare?\nNancy: A good first impression is important. ____________\nDave: For example?\nNancy: A suit or something formal that looks professional.",
+    "options": {
+      "A": "You have to dress properly.",
+      "B": "You need to speak carefully.",
+      "C": "You ought to show interest in the pay.",
+      "D": "You should ask questions about the job."
+    },
+    "answer": "A",
+    "explanation": "Nancy 後面舉例說「西裝或看起來專業的正式服裝」，可知前面是建議「你必須穿著得體」。",
+    "image": ""
+  },
+  {
+    "id": "eng-016",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅱ. 對話題",
+    "question": "Anna: Hey Terry, do you know that Lee Yang (李洋) and Wang Chi-lin (王齊麟) won a gold medal at the Paris Olympics?\nTerry: Yeah! That makes two gold medals, including the one from the Tokyo Olympics.\nAnna: Their skills are incredible. And their teamwork is super impressive, too!\nTerry: ____________\nAnna: Exactly! That’s why badminton is getting more popular in Taiwan these days.",
+    "options": {
+      "A": "They have decided not to work together.",
+      "B": "Some people say their success was just luck.",
+      "C": "I believe they don’t need to practice anymore.",
+      "D": "I think their success has motivated many people."
+    },
+    "answer": "D",
+    "explanation": "Anna 接著說「沒錯！這就是為什麼現在羽球在台灣越來越受歡迎」，呼應 Terry 說「我認為他們的成功激勵了許多人」。",
+    "image": ""
+  },
+  {
+    "id": "eng-017",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅱ. 對話題",
+    "question": "Mom: Guess what? A high school student offered his seat to me on the bus today. He’s so sweet!\nSon: ____________\nMom: That’s true, because I’d been working all day and I could hardly keep my eyes open.",
+    "options": {
+      "A": "Did you say anything?",
+      "B": "Maybe you looked tired.",
+      "C": "Surely he liked standing.",
+      "D": "Was he getting off the bus?"
+    },
+    "answer": "B",
+    "explanation": "媽媽回應「沒錯，因為我工作了一整天，累得幾乎睜不開眼睛」，可知兒子推測「也許妳看起來很累」。",
+    "image": ""
+  },
+  {
+    "id": "eng-018",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅱ. 對話題",
+    "question": "Housekeeping: May I help you?\nMrs. Liu: Yes. I’m Mrs. Liu. We’ve just changed rooms, from 706 to 1012. I think I lost my scarf during the move.\nHousekeeping: I’m sorry. ____________\nMrs. Liu: It’s blue and green, made of silk. Very expensive!",
+    "options": {
+      "A": "Where did you lose the scarf?",
+      "B": "Which room do you like better?",
+      "C": "What does your scarf look like?",
+      "D": "Why did you move to another room?"
+    },
+    "answer": "C",
+    "explanation": "劉太太描述圍巾「藍綠相間、絲質的」，可知房務人員詢問「妳的圍巾長什麼樣子？」。",
+    "image": ""
+  },
+  {
+    "id": "eng-019",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅱ. 對話題",
+    "question": "Ms. Lee: Are you an art lover, Johnson?\nJohnson: I’m passionate about art. I majored in art history and modern sculpture.\nMs. Lee: Impressive! ____________\nJohnson: Your focus on modern art matches my background and interests. I’m excited to use what I’ve learned at this job.\nMs. Lee: That’s great to hear. We’ll let you know the outcome as soon as possible.",
+    "options": {
+      "A": "Have you heard the outcome yet?",
+      "B": "Are you majoring in modern history?",
+      "C": "What’s your educational background?",
+      "D": "Why do you want to work at my gallery?"
+    },
+    "answer": "D",
+    "explanation": "Johnson 回答「貴畫廊對現代藝術的關注符合我的背景與興趣，我很興奮能把所學運用在這份工作上」，可知面試官問「你為什麼想在我的畫廊工作？」。",
+    "image": ""
+  },
+  {
+    "id": "eng-020",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅱ. 對話題",
+    "question": "Paul: I read an article online. It said Thomas Edison (湯瑪斯．愛迪生) didn’t actually invent the light bulb. What he did was make it work for homes.\nJack: Really? ____________\nPaul: The article said it’s Humphry Davy, a scientist. He created the first electric light.",
+    "options": {
+      "A": "But who finally switched it off?",
+      "B": "Then who came up with it first?",
+      "C": "Who bought the first light bulb anyway?",
+      "D": "So who did he really invite to his home?"
+    },
+    "answer": "B",
+    "explanation": "Paul 說愛迪生其實不是發明燈泡的人，Jack 驚訝地問「那誰是最先想出（發明）它的人？」。",
+    "image": ""
+  },
+  {
+    "id": "eng-021",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅲ. 綜合測驗（第一篇）",
+    "question": "Taiwan won 43 awards, including two golds, at the 47th WorldSkills Competition hosted by France in September 2024. About 1,400 students competed in over 60 skill categories __(21)__ robotics, carpentry, and refrigeration and air conditioning.",
+    "options": {
+      "A": "compared with",
+      "B": "except for",
+      "C": "such as",
+      "D": "rather than"
+    },
+    "answer": "C",
+    "explanation": "後方列舉機器人、木工、冷凍空調等技能項目，故用 such as（例如）。",
+    "image": ""
+  },
+  {
+    "id": "eng-022",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅲ. 綜合測驗（第一篇）",
+    "question": "Tsai said he dedicated many hours of study and practice to his skills. Encouraged __(22)__ his father, Tsai tried woodworking in kindergarten.",
+    "options": {
+      "A": "at",
+      "B": "by",
+      "C": "from",
+      "D": "with"
+    },
+    "answer": "B",
+    "explanation": "Encouraged by his father 表示「受到他父親的鼓勵」，被動語態用介系詞 by。",
+    "image": ""
+  },
+  {
+    "id": "eng-023",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅲ. 綜合測驗（第一篇）",
+    "question": "Chen joined a training program in refrigeration and air conditioning at the age of 15, and __(23)__ the six-month course when most people dropped out.",
+    "options": {
+      "A": "complete",
+      "B": "completed",
+      "C": "completing",
+      "D": "will complete"
+    },
+    "answer": "B",
+    "explanation": "and 連接對等動詞，與前面的過去式 joined 及後面的 dropped out 時態一致，故選過去式 completed。",
+    "image": ""
+  },
+  {
+    "id": "eng-024",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅲ. 綜合測驗（第一篇）",
+    "question": "The two winners are clear examples of learning by doing. They develop their skills through direct experience and __(24)__ over a long period of time.",
+    "options": {
+      "A": "constant practice",
+      "B": "giving awards",
+      "C": "robotics talents",
+      "D": "speech training"
+    },
+    "answer": "A",
+    "explanation": "題意：他們透過長時間的直接經驗與「持續練習（constant practice）」培養技能。",
+    "image": ""
+  },
+  {
+    "id": "eng-025",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅲ. 綜合測驗（第二篇）",
+    "question": "E-cigarettes were once advertised as a healthier choice than regular cigarettes. Their sweet flavors and cool designs have made the public believe they are harmless. __(25)__, the truth is e-cigarettes contain nicotine, which can lead to addiction and lung damage.",
+    "options": {
+      "A": "However",
+      "B": "Therefore",
+      "C": "At last",
+      "D": "By chance"
+    },
+    "answer": "A",
+    "explanation": "前句說大眾誤以為電子煙無害，後句轉折指出事實上電子煙含有尼古丁，故選 However（然而）。",
+    "image": ""
+  },
+  {
+    "id": "eng-026",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅲ. 綜合測驗（第二篇）",
+    "question": "According to an expert at the Einstein Medical Center in Philadelphia, __(26)__ a teaspoonful of liquid nicotine could kill a person weighing 91 kilograms.",
+    "options": {
+      "A": "as far as",
+      "B": "as tall as",
+      "C": "as little as",
+      "D": "as many as"
+    },
+    "answer": "C",
+    "explanation": "液態尼古丁（liquid nicotine）為不可數名詞，且強調「少至」一茶匙就足以致命，故選 as little as。",
+    "image": ""
+  },
+  {
+    "id": "eng-027",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅲ. 綜合測驗（第二篇）",
+    "question": "Despite the risks, the number of high school students who smoke e-cigarettes __(27)__ worldwide in the past five years.",
+    "options": {
+      "A": "double",
+      "B": "has doubled",
+      "C": "will double",
+      "D": "have doubled"
+    },
+    "answer": "B",
+    "explanation": "主詞為 the number（單數），且時間副詞 in the past five years 搭配現在完成式，故選 has doubled。",
+    "image": ""
+  },
+  {
+    "id": "eng-028",
+    "subject": "英文閱讀與寫作 - 114學年度統測英文試題",
+    "source": "Ⅲ. 綜合測驗（第二篇）",
+    "question": "One possible reason for this trend is the ease of buying e-cigarettes online. Sellers even deliver them to convenience stores. __(28)__, Taiwan’s government banned e-cigarettes starting in 2023.",
+    "options": {
+      "A": "To stop this rise",
+      "B": "Due to the price",
+      "C": "With regard to fashion",
+      "D": "Instead of taking action"
+    },
+    "answer": "A",
+    "explanation": "為了遏止青少年吸食電子煙人數上升的趨勢（To stop this rise），台灣政府自 2023 年起禁止電子煙。",
+    "image": ""
+  },
+  {
+    "id": "eng-029",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 攻略 P.58 字彙題",
+    "question": "In the past, many big television news stations and newspapers controlled the news to which we had _______.",
+    "options": {
+      "A": "burden",
+      "B": "belief",
+      "C": "arrival",
+      "D": "access"
+    },
+    "answer": "D",
+    "explanation": "have access to 表示「有機會接觸/取得」。burden 負擔；belief 信念；arrival 抵達；access 取得/接觸。",
+    "image": ""
+  },
+  {
+    "id": "eng-030",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 攻略 P.58 字彙題",
+    "question": "In the US one should make a(n) ______ before going to see a doctor.",
+    "options": {
+      "A": "appointment",
+      "B": "dressing",
+      "C": "exchange",
+      "D": "limitation"
+    },
+    "answer": "A",
+    "explanation": "make an appointment 表示「預約」。appointment 預約；dressing 沙拉醬；exchange 交換；limitation 限制。",
+    "image": ""
+  },
+  {
+    "id": "eng-031",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 攻略 P.58 字彙題",
+    "question": "David is now the best student in high school. It’s ______ that he will get a scholarship to the state university.",
+    "options": {
+      "A": "available",
+      "B": "various",
+      "C": "certain",
+      "D": "doubtful"
+    },
+    "answer": "C",
+    "explanation": "It's certain that... 表示「確定的是…」。available 有空的；various 不同的；certain 確定的；doubtful 懷疑的。",
+    "image": ""
+  },
+  {
+    "id": "eng-032",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 攻略 P.58 字彙題",
+    "question": "Vocational high school students should have greater ______ in themselves in order to learn English well.",
+    "options": {
+      "A": "influence",
+      "B": "dependence",
+      "C": "confidence",
+      "D": "performance"
+    },
+    "answer": "C",
+    "explanation": "have confidence in oneself 表示「對自己有信心」。influence 影響；dependence 依靠；confidence 信心；performance 表現。",
+    "image": ""
+  },
+  {
+    "id": "eng-033",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 攻略 P.58 字彙題",
+    "question": "If we don’t have good telephone ______, we may sound impolite to other people on the phone.",
+    "options": {
+      "A": "manners",
+      "B": "marks",
+      "C": "bills",
+      "D": "bases"
+    },
+    "answer": "A",
+    "explanation": "telephone manners 表示「電話禮貌」。manners 禮貌；marks 記號；bills 帳單；bases 基地。",
+    "image": ""
+  },
+  {
+    "id": "eng-034",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 攻略 P.58 字彙題",
+    "question": "The shy little boy spoke so ______ that I had a hard time hearing what he said.",
+    "options": {
+      "A": "bravely",
+      "B": "clearly",
+      "C": "openly",
+      "D": "softly"
+    },
+    "answer": "D",
+    "explanation": "害羞的小男孩說話太「輕聲地（softly）」，讓人很難聽清楚。bravely 勇敢地；clearly 清楚地；openly 公開地。",
+    "image": ""
+  },
+  {
+    "id": "eng-035",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 攻略 P.58 字彙題",
+    "question": "I’ve put on so much weight recently that these jeans are too ______ for me to wear now.",
+    "options": {
+      "A": "loose",
+      "B": "ripe",
+      "C": "swift",
+      "D": "tight"
+    },
+    "answer": "D",
+    "explanation": "最近胖了很多，所以這條牛仔褲太「緊（tight）」穿不下。loose 寬鬆的；ripe 成熟的；swift 迅速的。",
+    "image": ""
+  },
+  {
+    "id": "eng-036",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 攻略 P.58 字彙題（同義字）",
+    "question": "After his mother ordered him to turn off the TV, Tom reluctantly went to bed because his favorite show was not over yet.",
+    "options": {
+      "A": "indirectly",
+      "B": "informally",
+      "C": "untruthfully",
+      "D": "unwillingly"
+    },
+    "answer": "D",
+    "explanation": "reluctantly（勉強地）與 unwillingly（不情願地）同義。indirectly 間接地；informally 非正式地；untruthfully 不誠實地。",
+    "image": ""
+  },
+  {
+    "id": "eng-037",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 攻略 P.58 字彙題（同義字）",
+    "question": "Don’t park your car here because it is reserved for the handicapped.",
+    "options": {
+      "A": "fascinated",
+      "B": "twisted",
+      "C": "disabled",
+      "D": "endangered"
+    },
+    "answer": "C",
+    "explanation": "handicapped（殘障的）與 disabled（行動不便的）同義。fascinated 著迷的；twisted 扭曲的；endangered 危急的。",
+    "image": ""
+  },
+  {
+    "id": "eng-038",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 攻略 P.60 對話題",
+    "question": "Mary: How much are these pants?\nSales: Three thousand dollars.\nMary: Wow, that’s too expensive. ________________________.\nSales: I’m sorry, these pants are on sale and the tag price is 40% off the regular price already.",
+    "options": {
+      "A": "A size four shirt, please.",
+      "B": "Is there any discount?",
+      "C": "Can you take a rain check?",
+      "D": "I would like a refund, please."
+    },
+    "answer": "B",
+    "explanation": "店員回答已經特價六折了，可知 Mary 詢問「有任何折扣嗎？」。",
+    "image": ""
+  },
+  {
+    "id": "eng-039",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 攻略 P.60 對話題",
+    "question": "Jenny: I’ll take a pair of jeans in this style.\nSalesclerk: Great! Will that be all?\nJenny: Yes, that’s all.\nSalesclerk: __________________\nJenny: Cash, please.",
+    "options": {
+      "A": "I’ll think it over and let you know.",
+      "B": "I am very busy. Maybe tomorrow.",
+      "C": "Would you like to pay by cash or credit card?",
+      "D": "To be honest, I am not very good at it."
+    },
+    "answer": "C",
+    "explanation": "Jenny 回答「付現」，可知店員詢問「請問您要付現還是刷卡？」。",
+    "image": ""
+  },
+  {
+    "id": "eng-040",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 攻略 P.60 對話題",
+    "question": "Susan: Excuse me, may I exchange this shirt?\nClerk: What’s the problem, ma’am? ____________\nSusan: No, the size is OK. But there’s a stain on its back.\nClerk: Oh, sorry about that. Let me get you a new one.",
+    "options": {
+      "A": "Is it too big for you?",
+      "B": "Do you have it in red?",
+      "C": "Is this your final price?",
+      "D": "Do you have the receipt?"
+    },
+    "answer": "A",
+    "explanation": "Susan 回答「不，尺寸沒問題，但背面有污漬」，可知店員先猜問「是太大件了嗎？」。",
+    "image": ""
+  },
+  {
+    "id": "eng-041",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 攻略 P.60 對話題",
+    "question": "Salesperson: What can I do for you, ma’am?\nMelinda: I need to purchase a blouse.\nSalesperson: __________________\nMelinda: Medium.",
+    "options": {
+      "A": "Not that I would help you.",
+      "B": "Certainly.",
+      "C": "What is your size?",
+      "D": "What color do you prefer?"
+    },
+    "answer": "C",
+    "explanation": "Melinda 回答「中號（Medium）」，可知店員詢問「請問您的尺寸是？」。",
+    "image": ""
+  },
+  {
+    "id": "eng-042",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 Week 3 Cloze P.64",
+    "question": "Type 2 Diabetes is a disease that is becoming more common worldwide. Diabetes __(1)__ the amount of sugar in the blood increase, which, in turn, can cause other medical problems.",
+    "options": {
+      "A": "gets",
+      "B": "makes",
+      "C": "has"
+    },
+    "answer": "B",
+    "explanation": "make + O. + 原形動詞（increase），表示「使…增加」。",
+    "image": ""
+  },
+  {
+    "id": "eng-043",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 Week 3 Cloze P.64",
+    "question": "People with Diabetes have a greater chance of having a heart attack or __(2)__ kidney disease.",
+    "options": {
+      "A": "accessing",
+      "B": "developing",
+      "C": "entertaining"
+    },
+    "answer": "B",
+    "explanation": "develop a disease 表示「罹患/發展出疾病」。",
+    "image": ""
+  },
+  {
+    "id": "eng-044",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 Week 3 Cloze P.64",
+    "question": "Another aspect of the disease is that it can lead to the loss of a leg or one’s sight, which can make a person permanently __(3)__.",
+    "options": {
+      "A": "complete",
+      "B": "disappointed",
+      "C": "disabled"
+    },
+    "answer": "C",
+    "explanation": "失去腿或視力會使人永久「殘障（disabled）」。",
+    "image": ""
+  },
+  {
+    "id": "eng-045",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 Week 3 Cloze P.64",
+    "question": "Thankfully, there are some lifestyle changes we can make. If you are at risk, your doctor will have you __(4)__ your diet.",
+    "options": {
+      "A": "improve",
+      "B": "to improve",
+      "C": "improving"
+    },
+    "answer": "A",
+    "explanation": "使役動詞 have + 受詞 + 原形動詞（improve），表示「叫/使你改善飲食」。",
+    "image": ""
+  },
+  {
+    "id": "eng-046",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 3 Week 3 Cloze P.64",
+    "question": "As we get older, we need to __(5)__ our bodies more.",
+    "options": {
+      "A": "put up with",
+      "B": "take care of"
+    },
+    "answer": "B",
+    "explanation": "take care of 表示「照顧」；put up with 表示「忍受」。",
+    "image": ""
+  },
+  {
+    "id": "eng-047",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 P.76 Week 4 字彙題",
+    "question": "Once she had made a full recovery, Malala began ______ Edgbaston High School.",
+    "options": {
+      "A": "absorbing",
+      "B": "abusing",
+      "C": "attending",
+      "D": "attracting"
+    },
+    "answer": "C",
+    "explanation": "attend school 表示「上學/就讀」。absorbing 吸收；abusing 虐待/濫用；attending 參加/就讀；attracting 吸引。",
+    "image": ""
+  },
+  {
+    "id": "eng-048",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 P.76 Week 4 字彙題",
+    "question": "When the sunshine is too bright, we should wear sunglasses to ______ our eyes.",
+    "options": {
+      "A": "judge",
+      "B": "protect",
+      "C": "greet",
+      "D": "review"
+    },
+    "answer": "B",
+    "explanation": "戴太陽眼鏡是為了「保護（protect）」眼睛。judge 判斷；greet 打招呼；review 複習。",
+    "image": ""
+  },
+  {
+    "id": "eng-049",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 P.76 Week 4 字彙題",
+    "question": "To protect your head, when you ride a motorcycle, you must wear a ______.",
+    "options": {
+      "A": "beard",
+      "B": "helmet",
+      "C": "necklace",
+      "D": "tie"
+    },
+    "answer": "B",
+    "explanation": "騎機車要戴「安全帽（helmet）」保護頭部。beard 鬍子；necklace 項鍊；tie 領帶。",
+    "image": ""
+  },
+  {
+    "id": "eng-050",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 P.76 Week 4 字彙題",
+    "question": "David’s ______ hair color is brown, but he recently dyed it purple.",
+    "options": {
+      "A": "ancient",
+      "B": "historical",
+      "C": "natural",
+      "D": "opposite"
+    },
+    "answer": "C",
+    "explanation": "David「天生的（natural）」髮色是棕色的。ancient 古代的；historical 歷史的；opposite 相反的。",
+    "image": ""
+  },
+  {
+    "id": "eng-051",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 P.76 Week 4 字彙題",
+    "question": "We had better leave early to ______ the heavy traffic to get home ontime.",
+    "options": {
+      "A": "avoid",
+      "B": "drop",
+      "C": "invite",
+      "D": "mind"
+    },
+    "answer": "A",
+    "explanation": "早點出發以「避免（avoid）」塞車。drop 丟掉；invite 邀請；mind 注意/介意。",
+    "image": ""
+  },
+  {
+    "id": "eng-052",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 P.76 Week 4 字彙題",
+    "question": "The terrible fire had destroyed the ______ half of his body.",
+    "options": {
+      "A": "first",
+      "B": "lower",
+      "C": "other",
+      "D": "one"
+    },
+    "answer": "B",
+    "explanation": "lower half of his body 表示「下半身」。",
+    "image": ""
+  },
+  {
+    "id": "eng-053",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 P.76 Week 4 字彙題",
+    "question": "Since my teeth are very ______ to sweets, I don’t eat candies and cookies.",
+    "options": {
+      "A": "attractive",
+      "B": "effective",
+      "C": "positive",
+      "D": "sensitive"
+    },
+    "answer": "D",
+    "explanation": "be sensitive to 表示「對…敏感」。attractive 有吸引力的；effective 有效的；positive 正面的。",
+    "image": ""
+  },
+  {
+    "id": "eng-054",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 P.76 Week 4 字彙題（同義字）",
+    "question": "Hot springs are said to help heal skin diseases.",
+    "options": {
+      "A": "treat",
+      "B": "damage",
+      "C": "produce",
+      "D": "ignore"
+    },
+    "answer": "A",
+    "explanation": "heal（治療）與 treat（治療/對待）意義相近。damage 傷害；produce 生產；ignore 忽略。",
+    "image": ""
+  },
+  {
+    "id": "eng-055",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 P.76 Week 4 字彙題（同義字）",
+    "question": "According to studies, drinking one or two glasses of wine a week during pregnancy can have an impact on the baby’s brain.",
+    "options": {
+      "A": "excuse",
+      "B": "influence",
+      "C": "option",
+      "D": "agreement"
+    },
+    "answer": "B",
+    "explanation": "impact（影響）與 influence（影響）同義。excuse 藉口；option 選擇；agreement 同意。",
+    "image": ""
+  },
+  {
+    "id": "eng-056",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 P.76 Week 4 字彙題（同義字）",
+    "question": "I began to learn the piano when I was at college and soon found out that I was good at it.",
+    "options": {
+      "A": "decided",
+      "B": "discovered",
+      "C": "contained",
+      "D": "considered"
+    },
+    "answer": "B",
+    "explanation": "found out（發現）與 discovered（發現）同義。decided 決定；contained 包含；considered 考慮。",
+    "image": ""
+  },
+  {
+    "id": "eng-057",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 P.78 對話題",
+    "question": "Alex: Hey, Bill, are you interested in scuba diving?\nBill: Why do you ask?\nAlex: My friends and I are going to a new diving spot this weekend. So if you like, you can join us.\nBill: Great! ___________________\nAlex: We will hit the road right after school on Friday night.",
+    "options": {
+      "A": "Which route are you taking?",
+      "B": "When do you plan to leave?",
+      "C": "Do you need me to bring a bat?",
+      "D": "Will you go by car or by motorcycle?"
+    },
+    "answer": "B",
+    "explanation": "Alex 回答「我們週五晚上放學後就出發」，可知 Bill 問「你們打算什麼時候出發？」。",
+    "image": ""
+  },
+  {
+    "id": "eng-058",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 P.78 對話題",
+    "question": "Alison: Would you like to join the charity marathon this weekend?\nPeter: I don’t really like running. _____________\nAlison: Could you please give it a try? It’s for a good cause.\nPeter: All right, I’ll do it.",
+    "options": {
+      "A": "Let me join you.",
+      "B": "I go jogging daily.",
+      "C": "Let me think about it.",
+      "D": "I like long-distance races."
+    },
+    "answer": "C",
+    "explanation": "Peter 說不太喜歡跑步，先說「讓我考慮一下（Let me think about it.）」，經 Alison 勸說後才答應。",
+    "image": ""
+  },
+  {
+    "id": "eng-059",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 P.78 對話題",
+    "question": "Ann: Do you want to see a movie? There’s a terrific animated movie at the theater.\nDan: Animation? You mean like a cartoon? _____________\nAnn: Not at all. Many adults also enjoy animation, just like children do.",
+    "options": {
+      "A": "Isn’t that just for children?",
+      "B": "Won’t it be nice to see it again?",
+      "C": "Will the children go with us?",
+      "D": "Will you get the tickets now?"
+    },
+    "answer": "A",
+    "explanation": "Ann 回答「一點也不，很多大人也像小孩一樣喜歡動畫」，可知 Dan 問「那不是只給小孩看的嗎？」。",
+    "image": ""
+  },
+  {
+    "id": "eng-060",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 P.78 對話題",
+    "question": "Mary: Do you want to go to the modern art exhibition at the museum?\nLily: Very much. But it’s crowded on weekends.\nMary: Really?\nLily: Yes, I went there last Saturday; it was packed. I could hardly see my favorite paintings close up.\nMary: What a pity! _____________\nLily: Good idea. Which day would be best?",
+    "options": {
+      "A": "I prefer oil paintings to sculpture.",
+      "B": "You are too busy to visit the museum.",
+      "C": "Let’s go there sometime during the week.",
+      "D": "You shouldn’t have packed your paintings."
+    },
+    "answer": "C",
+    "explanation": "既然週末很擠，Mary 提議「我們找平日（during the week）去吧」，Lily 贊同並問哪一天最好。",
+    "image": ""
+  },
+  {
+    "id": "eng-061",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 Week 4 Cloze P.84",
+    "question": "Campaigns to emphasize the __(1)__ effects of plastics on our oceans have been particularly successful in raising awareness.",
+    "options": {
+      "A": "positive",
+      "B": "negative",
+      "C": "sensitive",
+      "D": "silent"
+    },
+    "answer": "B",
+    "explanation": "強調塑膠對海洋的「負面（negative）」影響。",
+    "image": ""
+  },
+  {
+    "id": "eng-062",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 Week 4 Cloze P.84",
+    "question": "In Europe, one way that people are trying to protect the planet __(2)__ by reusing plastic bottles.",
+    "options": {
+      "A": "have",
+      "B": "has",
+      "C": "are",
+      "D": "is"
+    },
+    "answer": "D",
+    "explanation": "主詞為單數 one way，be 動詞用 is。",
+    "image": ""
+  },
+  {
+    "id": "eng-063",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 Week 4 Cloze P.84",
+    "question": "In many European countries, people can __(3)__ empty bottles for money.",
+    "options": {
+      "A": "discover",
+      "B": "exchange",
+      "C": "consider"
+    },
+    "answer": "B",
+    "explanation": "exchange A for B 表示「用 A 交換 B」，此處指用空瓶換錢。",
+    "image": ""
+  },
+  {
+    "id": "eng-064",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 Week 4 Cloze P.84",
+    "question": "This stops people from __(4)__ them away.",
+    "options": {
+      "A": "throw",
+      "B": "throwing"
+    },
+    "answer": "B",
+    "explanation": "stop sb. from + V-ing 表示「阻止某人做某事」，介系詞 from 後接動名詞 throwing。",
+    "image": ""
+  },
+  {
+    "id": "eng-065",
+    "subject": "英文閱讀與寫作 - 16週總複習 Unit 3 & 4",
+    "source": "Unit 4 Week 4 Cloze P.84",
+    "question": "In the meantime, everybody __(5)__ that we should get rid of the old habit and try to avoid using throw-away plastics whenever possible.",
+    "options": {
+      "A": "agree",
+      "B": "agrees",
+      "C": "is agreeing"
+    },
+    "answer": "B",
+    "explanation": "不定代名詞 everybody 視為第三人稱單數，現在簡單式動詞加 s，故選 agrees。",
+    "image": ""
+  }
+]
